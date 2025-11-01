@@ -8,8 +8,8 @@ Spring Boot microservice for the **Glue Reply Java Developer Assessment**.
 
 | Tool | Version | Notes |
 |------|----------|-------|
-| **Java JDK** | 17 or higher | Java 21 recommended |
-| **Maven** | 3.9+ | Optional — the project includes a Maven Wrapper (`mvnw` / `mvnw.cmd`) |
+| **Java JDK** | 17  |or higher |
+| **Maven** | 3.9+ | Optional - the project includes a Maven Wrapper (`mvnw` / `mvnw.cmd`) |
 | **Git** | Latest | Required to clone the repository |
 
 
@@ -54,12 +54,7 @@ Then access the app at:
 - **Base URL:** [http://localhost:8080](http://localhost:8080)
 - **H2 Console:** [http://localhost:8080/h2-console](http://localhost:8080/h2-console)
 
-**H2 Database Credentials:**
-```
-JDBC URL: jdbc:h2:mem:videodb
-Username: sa
-Password: (leave blank)
-```
+
 
 ---
 
